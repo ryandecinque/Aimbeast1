@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29 07:57",
- "updated_utc": "2026-11-29T00:57:42Z",
+ "updated": "2026-11-29 08:02",
+ "updated_utc": "2026-11-29T01:02:28Z",
  "today": {
   "date": "2026-11-29",
   "progress": {}
@@ -11,9 +11,9 @@
    "name": "SMOOTH THIN TRACK V2",
    "master3": 616.0,
    "official_best": 555.0,
-   "best_14d": 445.0,
+   "best_14d": 452.0,
    "median_14d": 415,
-   "runs_14d": 10,
+   "runs_14d": 12,
    "steps": [
     0.0,
     168.0,
@@ -190,8 +190,8 @@
     {
      "date": "2026-11-29",
      "median": 445,
-     "best": 445,
-     "runs": 1
+     "best": 452,
+     "runs": 3
     }
    ]
   },
@@ -2207,26 +2207,26 @@
  "days": [
   {
    "date": "2026-11-29",
-   "runs": 1,
+   "runs": 3,
    "restarts": 1,
-   "rest_median_s": null,
-   "rest_longest_s": null,
+   "rest_median_s": 98,
+   "rest_longest_s": 181,
    "breaks": [],
    "playlists": [
     {
      "name": "(single scenario)",
-     "runs": 1,
+     "runs": 3,
      "first": "07:55",
-     "last": "07:55"
+     "last": "08:01"
     }
    ],
    "scenarios": [
     {
      "name": "SMOOTH THIN TRACK V2 - RANKED",
-     "runs": 1,
+     "runs": 3,
      "routine": "(single scenario)",
      "first": "07:55",
-     "best": 445,
+     "best": 452,
      "median": 445
     }
    ]
@@ -8098,7 +8098,7 @@
   }
  ],
  "rest_effect": {
-  "runs": 1657,
+  "runs": 1659,
   "days": 44,
   "groups": [
    {
@@ -8108,7 +8108,7 @@
    },
    {
     "label": "Later attempts, rest under 20 s",
-    "runs": 123,
+    "runs": 124,
     "pct": 100.0
    },
    {
@@ -12403,12 +12403,12 @@
   "2026-11-29": [
    {
     "scenario": "SMOOTH THIN TRACK V2 - RANKED",
-    "runs": 2,
-    "on_target": 32,
-    "reaction_ms": 134,
-    "overshoot_pct": 38,
+    "runs": 4,
+    "on_target": 33,
+    "reaction_ms": 142,
+    "overshoot_pct": 40,
     "pps_by_distance": {
-     "mid": 6.3
+     "mid": 7.0
     }
    }
   ]
@@ -13651,16 +13651,16 @@
   "2026-11-29": [
    {
     "scenario": "Smooth Thin Track V2",
-    "score": 445,
-    "time": "07:54",
+    "score": 452,
+    "time": "08:00",
     "gif": "best-smooththin-2026-11-29",
     "video": true,
-    "on_target": 38,
+    "on_target": 37,
     "reaction_ms": 150,
-    "overshoot_pct": 35,
-    "best_14d": 445,
+    "overshoot_pct": 40,
+    "best_14d": 452,
     "master3": 616,
-    "note": "Best of 2 recorded today (median 271). The clip is its 8 seconds with the most hits.",
+    "note": "Best of 4 recorded today (median 416). The clip is its 8 seconds with the most hits.",
     "model": {
      "none": "Not available: model videos are for tracking runs only."
     }
@@ -13933,7 +13933,7 @@
    "2026-11-29": [
     {
      "title": "Smooth Thin Track V2",
-     "score": 445,
+     "score": 452,
      "old": 415
     }
    ],
