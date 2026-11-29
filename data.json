@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-26 18:12",
- "updated_utc": "2026-11-26T11:12:46Z",
+ "updated": "2026-11-29 07:57",
+ "updated_utc": "2026-11-29T00:57:42Z",
  "today": {
-  "date": "2026-11-26",
+  "date": "2026-11-29",
   "progress": {}
  },
  "plan_start": "2026-10-07",
@@ -11,9 +11,9 @@
    "name": "SMOOTH THIN TRACK V2",
    "master3": 616.0,
    "official_best": 555.0,
-   "best_14d": 437.0,
+   "best_14d": 445.0,
    "median_14d": 415,
-   "runs_14d": 9,
+   "runs_14d": 10,
    "steps": [
     0.0,
     168.0,
@@ -152,8 +152,8 @@
    "master3": 726.0,
    "official_best": 591.0,
    "best_14d": 553.0,
-   "median_14d": 486,
-   "runs_14d": 119,
+   "median_14d": 483,
+   "runs_14d": 99,
    "steps": [
     0.0,
     198.0,
@@ -185,6 +185,12 @@
      "date": "2026-11-26",
      "median": 415,
      "best": 415,
+     "runs": 1
+    },
+    {
+     "date": "2026-11-29",
+     "median": 445,
+     "best": 445,
      "runs": 1
     }
    ]
@@ -2199,6 +2205,32 @@
   }
  ],
  "days": [
+  {
+   "date": "2026-11-29",
+   "runs": 1,
+   "restarts": 1,
+   "rest_median_s": null,
+   "rest_longest_s": null,
+   "breaks": [],
+   "playlists": [
+    {
+     "name": "(single scenario)",
+     "runs": 1,
+     "first": "07:55",
+     "last": "07:55"
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "SMOOTH THIN TRACK V2 - RANKED",
+     "runs": 1,
+     "routine": "(single scenario)",
+     "first": "07:55",
+     "best": 445,
+     "median": 445
+    }
+   ]
+  },
   {
    "date": "2026-11-26",
    "runs": 24,
@@ -8066,12 +8098,12 @@
   }
  ],
  "rest_effect": {
-  "runs": 1656,
-  "days": 43,
+  "runs": 1657,
+  "days": 44,
   "groups": [
    {
     "label": "First attempt on a scenario",
-    "runs": 651,
+    "runs": 652,
     "pct": 100.0
    },
    {
@@ -12367,6 +12399,18 @@
      "mid": 6.9
     }
    }
+  ],
+  "2026-11-29": [
+   {
+    "scenario": "SMOOTH THIN TRACK V2 - RANKED",
+    "runs": 2,
+    "on_target": 32,
+    "reaction_ms": 134,
+    "overshoot_pct": 38,
+    "pps_by_distance": {
+     "mid": 6.3
+    }
+   }
   ]
  },
  "aim_moments": {
@@ -13603,6 +13647,24 @@
      "none": "Not available: model videos are for tracking runs only."
     }
    }
+  ],
+  "2026-11-29": [
+   {
+    "scenario": "Smooth Thin Track V2",
+    "score": 445,
+    "time": "07:54",
+    "gif": "best-smooththin-2026-11-29",
+    "video": true,
+    "on_target": 38,
+    "reaction_ms": 150,
+    "overshoot_pct": 35,
+    "best_14d": 445,
+    "master3": 616,
+    "note": "Best of 2 recorded today (median 271). The clip is its 8 seconds with the most hits.",
+    "model": {
+     "none": "Not available: model videos are for tracking runs only."
+    }
+   }
   ]
  },
  "pbs": {
@@ -13868,6 +13930,13 @@
    }
   ],
   "plan_bests": {
+   "2026-11-29": [
+    {
+     "title": "Smooth Thin Track V2",
+     "score": 445,
+     "old": 415
+    }
+   ],
    "2026-10-09": [
     {
      "title": "Air Control Sphere - S",

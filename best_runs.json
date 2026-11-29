@@ -1172,5 +1172,23 @@
     "none": "Not available: model videos are for tracking runs only."
    }
   }
+ ],
+ "2026-11-29": [
+  {
+   "scenario": "Smooth Thin Track V2",
+   "score": 445,
+   "time": "07:54",
+   "gif": "best-smooththin-2026-11-29",
+   "video": true,
+   "on_target": 38,
+   "reaction_ms": 150,
+   "overshoot_pct": 35,
+   "best_14d": 445,
+   "master3": 616,
+   "note": "Best of 2 recorded today (median 271). The clip is its 8 seconds with the most hits.",
+   "model": {
+    "none": "Not available: model videos are for tracking runs only."
+   }
+  }
  ]
 }
