@@ -1189,6 +1189,23 @@
    "model": {
     "none": "Not available: model videos are for tracking runs only."
    }
+  },
+  {
+   "scenario": "Air Track Smooth V3 150%",
+   "score": 453,
+   "time": "08:05",
+   "gif": "best-airtrack-2026-11-29",
+   "video": true,
+   "on_target": 29,
+   "reaction_ms": 108,
+   "overshoot_pct": 10,
+   "best_14d": 468,
+   "master3": 660,
+   "note": "Best of 3 recorded today (median 416). The clip is its 8 seconds with the most hits.",
+   "model": {
+    "file": "model-airtrack-2026-11-29",
+    "label": "Model: 540"
+   }
   }
  ]
 }
