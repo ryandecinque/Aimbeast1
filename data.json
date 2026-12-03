@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29 08:07",
- "updated_utc": "2026-11-29T01:07:21Z",
+ "updated": "2026-12-03 16:02",
+ "updated_utc": "2026-12-03T09:02:56Z",
  "today": {
-  "date": "2026-11-29",
+  "date": "2026-12-03",
   "progress": {}
  },
  "plan_start": "2026-10-07",
@@ -40,8 +40,8 @@
    "master3": 660.0,
    "official_best": 548.0,
    "best_14d": 468.0,
-   "median_14d": 417,
-   "runs_14d": 9,
+   "median_14d": 424,
+   "runs_14d": 10,
    "steps": [
     0.0,
     180.0,
@@ -152,8 +152,8 @@
    "master3": 726.0,
    "official_best": 591.0,
    "best_14d": 553.0,
-   "median_14d": 483,
-   "runs_14d": 99,
+   "median_14d": 508,
+   "runs_14d": 15,
    "steps": [
     0.0,
     198.0,
@@ -328,6 +328,12 @@
      "median": 417,
      "best": 453,
      "runs": 3
+    },
+    {
+     "date": "2026-12-03",
+     "median": 444,
+     "best": 444,
+     "runs": 1
     }
    ]
   },
@@ -2211,6 +2217,32 @@
   }
  ],
  "days": [
+  {
+   "date": "2026-12-03",
+   "runs": 1,
+   "restarts": 1,
+   "rest_median_s": null,
+   "rest_longest_s": null,
+   "breaks": [],
+   "playlists": [
+    {
+     "name": "(single scenario)",
+     "runs": 1,
+     "first": "16:00",
+     "last": "16:00"
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "AIR TRACK SMOOTH V3 150% - RANKED",
+     "runs": 1,
+     "routine": "(single scenario)",
+     "first": "16:00",
+     "best": 444,
+     "median": 444
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "runs": 6,
@@ -8112,8 +8144,8 @@
   }
  ],
  "rest_effect": {
-  "runs": 1661,
-  "days": 44,
+  "runs": 1663,
+  "days": 45,
   "groups": [
    {
     "label": "First attempt on a scenario",
@@ -8127,7 +8159,7 @@
    },
    {
     "label": "Later attempts, rest 20 s to 2 min",
-    "runs": 608,
+    "runs": 609,
     "pct": 101.2
    },
    {
@@ -12437,6 +12469,20 @@
      "mid": 7.0
     }
    }
+  ],
+  "2026-12-03": [
+   {
+    "scenario": "AIR TRACK SMOOTH V3 150 - RANKED",
+    "runs": 1,
+    "on_target": 28,
+    "reaction_ms": 83,
+    "overshoot_pct": 11,
+    "pps_by_distance": {
+     "far": 5.6,
+     "mid": 8.0,
+     "close": 6.8
+    }
+   }
   ]
  },
  "aim_moments": {
@@ -13706,6 +13752,24 @@
     "model": {
      "file": "model-airtrack-2026-11-29",
      "label": "Model: 540"
+    }
+   }
+  ],
+  "2026-12-03": [
+   {
+    "scenario": "Air Track Smooth V3 150%",
+    "score": 444,
+    "time": "15:59",
+    "gif": "best-airtrack-2026-12-03",
+    "video": true,
+    "on_target": 28,
+    "reaction_ms": 83,
+    "overshoot_pct": 11,
+    "best_14d": 468,
+    "master3": 660,
+    "note": "Best of 1 recorded today (median 443). The clip is its 8 seconds with the most hits.",
+    "model": {
+     "none": "Not available: model videos are for tracking runs only."
     }
    }
   ]
