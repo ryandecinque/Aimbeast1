@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 13:22",
- "updated_utc": "2026-12-04T06:22:39Z",
+ "updated": "2026-12-04 13:33",
+ "updated_utc": "2026-12-04T06:33:05Z",
  "today": {
   "date": "2026-12-04",
   "progress": {}
@@ -153,7 +153,7 @@
    "official_best": 591.0,
    "best_14d": 587.0,
    "median_14d": 460,
-   "runs_14d": 13,
+   "runs_14d": 14,
    "steps": [
     0.0,
     198.0,
@@ -735,7 +735,7 @@
      "date": "2026-12-04",
      "median": 460,
      "best": 587,
-     "runs": 13
+     "runs": 14
     }
    ]
   }
@@ -2225,9 +2225,9 @@
  "days": [
   {
    "date": "2026-12-04",
-   "runs": 13,
-   "restarts": 24,
-   "rest_median_s": 54,
+   "runs": 14,
+   "restarts": 25,
+   "rest_median_s": 58,
    "rest_longest_s": 418,
    "breaks": [
     {
@@ -2240,15 +2240,15 @@
    "playlists": [
     {
      "name": "(single scenario)",
-     "runs": 13,
+     "runs": 14,
      "first": "12:26",
-     "last": "13:21"
+     "last": "13:26"
     }
    ],
    "scenarios": [
     {
      "name": "ZEUS TRACK EVO - NOBLINK",
-     "runs": 13,
+     "runs": 14,
      "routine": "(single scenario)",
      "first": "12:26",
      "best": 587,
@@ -8183,7 +8183,7 @@
   }
  ],
  "rest_effect": {
-  "runs": 1678,
+  "runs": 1680,
   "days": 46,
   "groups": [
    {
@@ -8198,7 +8198,7 @@
    },
    {
     "label": "Later attempts, rest 20 s to 2 min",
-    "runs": 617,
+    "runs": 618,
     "pct": 101.2
    },
    {
@@ -12526,14 +12526,14 @@
   "2026-12-04": [
    {
     "scenario": "ZEUS TRACK EVO - NOBLINK",
-    "runs": 14,
+    "runs": 15,
     "on_target": 32,
     "reaction_ms": 150,
-    "overshoot_pct": 39,
+    "overshoot_pct": 40,
     "pps_by_distance": {
      "far": 7.4,
      "mid": 8.1,
-     "close": 7.3
+     "close": 7.4
     }
    }
   ]
