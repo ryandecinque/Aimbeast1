@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 12:33",
- "updated_utc": "2026-12-04T05:33:17Z",
+ "updated": "2026-12-04 12:42",
+ "updated_utc": "2026-12-04T05:42:45Z",
  "today": {
   "date": "2026-12-04",
   "progress": {}
@@ -151,9 +151,9 @@
    "name": "ZEUS TRACK EVO - NOBLINK",
    "master3": 726.0,
    "official_best": 591.0,
-   "best_14d": 448.0,
+   "best_14d": 460.0,
    "median_14d": 435,
-   "runs_14d": 2,
+   "runs_14d": 4,
    "steps": [
     0.0,
     198.0,
@@ -734,8 +734,8 @@
     {
      "date": "2026-12-04",
      "median": 435,
-     "best": 448,
-     "runs": 2
+     "best": 460,
+     "runs": 4
     }
    ]
   }
@@ -2225,26 +2225,26 @@
  "days": [
   {
    "date": "2026-12-04",
-   "runs": 2,
-   "restarts": 4,
-   "rest_median_s": 149,
-   "rest_longest_s": 149,
+   "runs": 4,
+   "restarts": 5,
+   "rest_median_s": 113,
+   "rest_longest_s": 418,
    "breaks": [],
    "playlists": [
     {
      "name": "(single scenario)",
-     "runs": 2,
+     "runs": 4,
      "first": "12:26",
-     "last": "12:30"
+     "last": "12:41"
     }
    ],
    "scenarios": [
     {
      "name": "ZEUS TRACK EVO - NOBLINK",
-     "runs": 2,
+     "runs": 4,
      "routine": "(single scenario)",
      "first": "12:26",
-     "best": 448,
+     "best": 460,
      "median": 435
     }
    ]
@@ -8176,7 +8176,7 @@
   }
  ],
  "rest_effect": {
-  "runs": 1668,
+  "runs": 1670,
   "days": 46,
   "groups": [
    {
@@ -8191,7 +8191,7 @@
    },
    {
     "label": "Later attempts, rest 20 s to 2 min",
-    "runs": 610,
+    "runs": 611,
     "pct": 101.2
    },
    {
@@ -12519,14 +12519,14 @@
   "2026-12-04": [
    {
     "scenario": "ZEUS TRACK EVO - NOBLINK",
-    "runs": 2,
-    "on_target": 29,
+    "runs": 4,
+    "on_target": 30,
     "reaction_ms": 150,
-    "overshoot_pct": 40,
+    "overshoot_pct": 38,
     "pps_by_distance": {
-     "far": 7.5,
+     "far": 7.3,
      "mid": 7.7,
-     "close": 7.0
+     "close": 7.3
     }
    }
   ]
@@ -13822,18 +13822,19 @@
   "2026-12-04": [
    {
     "scenario": "Zeus Track Evo - Noblink",
-    "score": 448,
-    "time": "12:29",
+    "score": 462,
+    "time": "12:40",
     "gif": "best-zeus-2026-12-04",
     "video": true,
-    "on_target": 30,
+    "on_target": 32,
     "reaction_ms": 150,
-    "overshoot_pct": 40,
-    "best_14d": 448,
+    "overshoot_pct": 32,
+    "best_14d": 462,
     "master3": 726,
-    "note": "Best of 2 recorded today (median 434). The clip is its 8 seconds with the most hits.",
+    "note": "Best of 4 recorded today (median 434). The clip is its 8 seconds with the most hits.",
     "model": {
-     "none": "Not available: model videos are for tracking runs only."
+     "file": "model-zeus-2026-12-04",
+     "label": "Model: 554"
     }
    }
   ]
