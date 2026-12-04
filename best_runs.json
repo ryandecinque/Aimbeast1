@@ -1229,19 +1229,18 @@
  "2026-12-04": [
   {
    "scenario": "Zeus Track Evo - Noblink",
-   "score": 462,
-   "time": "12:40",
+   "score": 587,
+   "time": "12:43",
    "gif": "best-zeus-2026-12-04",
    "video": true,
-   "on_target": 32,
-   "reaction_ms": 150,
-   "overshoot_pct": 32,
-   "best_14d": 462,
+   "on_target": 42,
+   "reaction_ms": 167,
+   "overshoot_pct": 35,
+   "best_14d": 587,
    "master3": 726,
-   "note": "Best of 4 recorded today (median 434). The clip is its 8 seconds with the most hits.",
+   "note": "Best of 6 recorded today (median 453). My best since the score log started (was 581). All-time best is 591. The clip is its 8 seconds with the most hits.",
    "model": {
-    "file": "model-zeus-2026-12-04",
-    "label": "Model: 554"
+    "none": "Not available: model videos are for tracking runs only."
    }
   }
  ]
