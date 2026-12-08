@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04 13:33",
- "updated_utc": "2026-12-04T06:33:05Z",
+ "updated": "2026-12-08 10:22",
+ "updated_utc": "2026-12-08T03:22:49Z",
  "today": {
-  "date": "2026-12-04",
+  "date": "2026-12-08",
   "progress": {}
  },
  "plan_start": "2026-10-07",
@@ -152,8 +152,8 @@
    "master3": 726.0,
    "official_best": 591.0,
    "best_14d": 587.0,
-   "median_14d": 460,
-   "runs_14d": 14,
+   "median_14d": 459,
+   "runs_14d": 16,
    "steps": [
     0.0,
     198.0,
@@ -736,6 +736,12 @@
      "median": 460,
      "best": 587,
      "runs": 14
+    },
+    {
+     "date": "2026-12-08",
+     "median": 450,
+     "best": 457,
+     "runs": 2
     }
    ]
   }
@@ -2223,6 +2229,40 @@
   }
  ],
  "days": [
+  {
+   "date": "2026-12-08",
+   "runs": 3,
+   "restarts": 0,
+   "rest_median_s": 60,
+   "rest_longest_s": 78,
+   "breaks": [],
+   "playlists": [
+    {
+     "name": "(single scenario)",
+     "runs": 3,
+     "first": "10:17",
+     "last": "10:21"
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "AIR CLOSE",
+     "runs": 1,
+     "routine": "(single scenario)",
+     "first": "10:17",
+     "best": 271,
+     "median": 271
+    },
+    {
+     "name": "ZEUS TRACK EVO - NOBLINK",
+     "runs": 2,
+     "routine": "(single scenario)",
+     "first": "10:20",
+     "best": 457,
+     "median": 450
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "runs": 14,
@@ -8183,12 +8223,12 @@
   }
  ],
  "rest_effect": {
-  "runs": 1680,
-  "days": 46,
+  "runs": 1682,
+  "days": 47,
   "groups": [
    {
     "label": "First attempt on a scenario",
-    "runs": 654,
+    "runs": 656,
     "pct": 100.0
    },
    {
@@ -12536,6 +12576,30 @@
      "close": 7.4
     }
    }
+  ],
+  "2026-12-08": [
+   {
+    "scenario": "AIR CLOSE",
+    "runs": 1,
+    "on_target": 20,
+    "reaction_ms": 167,
+    "overshoot_pct": 16,
+    "pps_by_distance": {
+     "close": 4.5
+    }
+   },
+   {
+    "scenario": "ZEUS TRACK EVO - NOBLINK",
+    "runs": 2,
+    "on_target": 32,
+    "reaction_ms": 142,
+    "overshoot_pct": 42,
+    "pps_by_distance": {
+     "far": 6.4,
+     "mid": 7.1,
+     "close": 8.4
+    }
+   }
   ]
  },
  "aim_moments": {
@@ -13841,6 +13905,25 @@
     "note": "Best of 6 recorded today (median 453). My best since the score log started (was 581). All-time best is 591. The clip is its 8 seconds with the most hits.",
     "model": {
      "none": "Not available: model videos are for tracking runs only."
+    }
+   }
+  ],
+  "2026-12-08": [
+   {
+    "scenario": "Zeus Track Evo - Noblink",
+    "score": 457,
+    "time": "10:19",
+    "gif": "best-zeus-2026-12-08",
+    "video": true,
+    "on_target": 31,
+    "reaction_ms": 133,
+    "overshoot_pct": 40,
+    "best_14d": 587,
+    "master3": 726,
+    "note": "Best of 2 recorded today (median 448). The clip is its 8 seconds with the most hits.",
+    "model": {
+     "file": "model-zeus-2026-12-08",
+     "label": "Model: 548"
     }
    }
   ]
