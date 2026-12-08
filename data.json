@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 10:37",
- "updated_utc": "2026-12-08T03:37:25Z",
+ "updated": "2026-12-08 10:42",
+ "updated_utc": "2026-12-08T03:42:30Z",
  "today": {
   "date": "2026-12-08",
   "progress": {}
@@ -153,7 +153,7 @@
    "official_best": 591.0,
    "best_14d": 587.0,
    "median_14d": 460,
-   "runs_14d": 19,
+   "runs_14d": 21,
    "steps": [
     0.0,
     198.0,
@@ -739,9 +739,9 @@
     },
     {
      "date": "2026-12-08",
-     "median": 457,
-     "best": 504,
-     "runs": 5
+     "median": 472,
+     "best": 537,
+     "runs": 7
     }
    ]
   }
@@ -2231,17 +2231,17 @@
  "days": [
   {
    "date": "2026-12-08",
-   "runs": 6,
-   "restarts": 1,
+   "runs": 8,
+   "restarts": 4,
    "rest_median_s": 146,
    "rest_longest_s": 272,
    "breaks": [],
    "playlists": [
     {
      "name": "(single scenario)",
-     "runs": 6,
+     "runs": 8,
      "first": "10:17",
-     "last": "10:35"
+     "last": "10:41"
     }
    ],
    "scenarios": [
@@ -2255,11 +2255,11 @@
     },
     {
      "name": "ZEUS TRACK EVO - NOBLINK",
-     "runs": 5,
+     "runs": 7,
      "routine": "(single scenario)",
      "first": "10:20",
-     "best": 504,
-     "median": 457
+     "best": 537,
+     "median": 472
     }
    ]
   },
@@ -8223,7 +8223,7 @@
   }
  ],
  "rest_effect": {
-  "runs": 1686,
+  "runs": 1687,
   "days": 47,
   "groups": [
    {
@@ -12590,13 +12590,13 @@
    },
    {
     "scenario": "ZEUS TRACK EVO - NOBLINK",
-    "runs": 5,
+    "runs": 7,
     "on_target": 32,
     "reaction_ms": 150,
     "overshoot_pct": 40,
     "pps_by_distance": {
      "far": 6.5,
-     "mid": 8.2,
+     "mid": 8.3,
      "close": 8.3
     }
    }
@@ -13911,16 +13911,16 @@
   "2026-12-08": [
    {
     "scenario": "Zeus Track Evo - Noblink",
-    "score": 504,
-    "time": "10:28",
+    "score": 537,
+    "time": "10:40",
     "gif": "best-zeus-2026-12-08",
     "video": true,
     "on_target": 36,
-    "reaction_ms": 133,
-    "overshoot_pct": 40,
+    "reaction_ms": 150,
+    "overshoot_pct": 33,
     "best_14d": 587,
     "master3": 726,
-    "note": "Best of 4 recorded today (median 464). The clip is its 8 seconds with the most hits.",
+    "note": "Best of 7 recorded today (median 471). The clip is its 8 seconds with the most hits.",
     "model": {
      "none": "Not available: model videos are for tracking runs only."
     }
