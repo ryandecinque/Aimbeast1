@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10 13:47",
- "updated_utc": "2026-12-10T06:47:25Z",
+ "updated": "2026-12-10 13:52",
+ "updated_utc": "2026-12-10T06:52:32Z",
  "today": {
   "date": "2026-12-10",
   "progress": {}
@@ -40,8 +40,8 @@
    "master3": 660.0,
    "official_best": 548.0,
    "best_14d": 476.0,
-   "median_14d": 421,
-   "runs_14d": 22,
+   "median_14d": 424,
+   "runs_14d": 26,
    "steps": [
     0.0,
     180.0,
@@ -197,149 +197,13 @@
   },
   {
    "name": "AIR TRACK SMOOTH V3 150%",
-   "baseline": {
-    "median": 447,
-    "best": 545,
-    "runs": 94
-   },
+   "baseline": null,
    "days": [
     {
-     "date": "2026-09-23",
-     "median": 442,
-     "best": 494,
-     "runs": 3
-    },
-    {
-     "date": "2026-09-24",
-     "median": 430,
-     "best": 438,
-     "runs": 3
-    },
-    {
-     "date": "2026-09-25",
-     "median": 454,
-     "best": 487,
-     "runs": 15
-    },
-    {
-     "date": "2026-09-26",
-     "median": 435,
-     "best": 436,
-     "runs": 3
-    },
-    {
-     "date": "2026-09-27",
-     "median": 463,
-     "best": 505,
-     "runs": 9
-    },
-    {
-     "date": "2026-09-28",
-     "median": 433,
-     "best": 473,
-     "runs": 12
-    },
-    {
-     "date": "2026-09-29",
-     "median": 472,
-     "best": 521,
-     "runs": 18
-    },
-    {
-     "date": "2026-09-30",
-     "median": 416,
-     "best": 482,
-     "runs": 3
-    },
-    {
-     "date": "2026-10-01",
-     "median": 463,
-     "best": 499,
-     "runs": 13
-    },
-    {
-     "date": "2026-10-02",
-     "median": 413,
-     "best": 445,
-     "runs": 5
-    },
-    {
-     "date": "2026-10-03",
-     "median": 488,
-     "best": 545,
-     "runs": 10
-    },
-    {
-     "date": "2026-10-07",
-     "median": 404,
-     "best": 537,
-     "runs": 16
-    },
-    {
-     "date": "2026-10-09",
-     "median": 482,
-     "best": 526,
-     "runs": 8
-    },
-    {
-     "date": "2026-10-12",
-     "median": 441,
-     "best": 461,
-     "runs": 5
-    },
-    {
-     "date": "2026-10-13",
-     "median": 458,
-     "best": 477,
-     "runs": 3
-    },
-    {
-     "date": "2026-10-16",
-     "median": 489,
-     "best": 497,
-     "runs": 5
-    },
-    {
-     "date": "2026-11-04",
-     "median": 434,
-     "best": 472,
-     "runs": 11
-    },
-    {
-     "date": "2026-11-05",
-     "median": 427,
-     "best": 480,
-     "runs": 20
-    },
-    {
-     "date": "2026-11-06",
-     "median": 464,
-     "best": 510,
-     "runs": 10
-    },
-    {
-     "date": "2026-11-26",
-     "median": 423,
-     "best": 468,
-     "runs": 6
-    },
-    {
-     "date": "2026-11-29",
-     "median": 417,
-     "best": 453,
-     "runs": 3
-    },
-    {
-     "date": "2026-12-03",
-     "median": 431,
-     "best": 444,
-     "runs": 4
-    },
-    {
      "date": "2026-12-10",
-     "median": 419,
-     "best": 476,
-     "runs": 9
+     "median": 457,
+     "best": 459,
+     "runs": 3
     }
    ]
   },
@@ -2237,27 +2101,27 @@
  "days": [
   {
    "date": "2026-12-10",
-   "runs": 9,
-   "restarts": 11,
-   "rest_median_s": 95,
+   "runs": 13,
+   "restarts": 15,
+   "rest_median_s": 69,
    "rest_longest_s": 165,
    "breaks": [],
    "playlists": [
     {
      "name": "(single scenario)",
-     "runs": 9,
+     "runs": 13,
      "first": "13:22",
-     "last": "13:45"
+     "last": "13:52"
     }
    ],
    "scenarios": [
     {
      "name": "AIR TRACK SMOOTH V3 150% - RANKED",
-     "runs": 9,
+     "runs": 13,
      "routine": "(single scenario)",
      "first": "13:22",
-     "best": 476,
-     "median": 419
+     "best": 459,
+     "median": 457
     }
    ]
   },
@@ -2348,9 +2212,7 @@
      "name": "AIR TRACK SMOOTH V3 150% - RANKED",
      "runs": 4,
      "routine": "(single scenario)",
-     "first": "16:00",
-     "best": 444,
-     "median": 431
+     "first": "16:00"
     }
    ]
   },
@@ -2382,9 +2244,7 @@
      "name": "AIR TRACK SMOOTH V3 150% - RANKED",
      "runs": 3,
      "routine": "(single scenario)",
-     "first": "08:04",
-     "best": 453,
-     "median": 417
+     "first": "08:04"
     }
    ]
   },
@@ -2441,9 +2301,7 @@
      "name": "AIR TRACK SMOOTH V3 150% - RANKED",
      "runs": 6,
      "routine": "AIMBEAST 1 INTERMEDIATE",
-     "first": "03:23",
-     "best": 468,
-     "median": 423
+     "first": "03:23"
     },
     {
      "name": "PASU TRACK EVO (RCT) - 0.85X",
@@ -3672,9 +3530,7 @@
      "name": "AIR TRACK SMOOTH V3 150% - RANKED",
      "runs": 10,
      "routine": "AIMBEAST 1 INTERMEDIATE",
-     "first": "07:02",
-     "best": 510,
-     "median": 464
+     "first": "07:02"
     },
     {
      "name": "AIR CONTROL SPHERE - S - RANKED",
@@ -3797,9 +3653,7 @@
      "name": "AIR TRACK SMOOTH V3 150% - RANKED",
      "runs": 20,
      "routine": "AIMBEAST 1 INTERMEDIATE",
-     "first": "02:30",
-     "best": 480,
-     "median": 427
+     "first": "02:30"
     },
     {
      "name": "AIR CONTROL SPHERE - S - RANKED",
@@ -4184,9 +4038,7 @@
      "name": "AIR TRACK SMOOTH V3 150% - RANKED",
      "runs": 11,
      "routine": "AIMBEAST 1 INTERMEDIATE",
-     "first": "17:05",
-     "best": 472,
-     "median": 434
+     "first": "17:05"
     },
     {
      "name": "AIR CONTROL SPHERE - S - RANKED",
@@ -6609,9 +6461,7 @@
      "name": "AIR TRACK SMOOTH V3 150% - RANKED",
      "runs": 5,
      "routine": "OTHERS 1",
-     "first": "14:13",
-     "best": 497,
-     "median": 489
+     "first": "14:13"
     },
     {
      "name": "SMOOTH THIN TRACK V2 (EZ) BURST",
@@ -7062,9 +6912,7 @@
      "name": "AIR TRACK SMOOTH V3 150% - RANKED",
      "runs": 3,
      "routine": "RANK INT A",
-     "first": "00:00",
-     "best": 477,
-     "median": 458
+     "first": "00:00"
     },
     {
      "name": "AIR CONTROL SPHERE - S - RANKED",
@@ -7265,9 +7113,7 @@
      "name": "AIR TRACK SMOOTH V3 150% - RANKED",
      "runs": 5,
      "routine": "RANK INT A",
-     "first": "23:48",
-     "best": 461,
-     "median": 441
+     "first": "23:48"
     }
    ]
   },
@@ -7608,9 +7454,7 @@
      "name": "AIR TRACK SMOOTH V3 150% - RANKED",
      "runs": 8,
      "routine": "RANK INT A",
-     "first": "07:32",
-     "best": 526,
-     "median": 482
+     "first": "07:32"
     },
     {
      "name": "AIR CONTROL SPHERE - S - RANKED",
@@ -8046,9 +7890,7 @@
      "name": "AIR TRACK SMOOTH V3 150% - RANKED",
      "runs": 16,
      "routine": "RANK INT A",
-     "first": "05:17",
-     "best": 537,
-     "median": 404
+     "first": "05:17"
     },
     {
      "name": "AIR CONTROL SPHERE - S - RANKED",
@@ -8255,27 +8097,27 @@
   }
  ],
  "rest_effect": {
-  "runs": 1704,
-  "days": 48,
+  "runs": 1606,
+  "days": 47,
   "groups": [
    {
     "label": "First attempt on a scenario",
-    "runs": 657,
+    "runs": 643,
     "pct": 100.0
    },
    {
     "label": "Later attempts, rest under 20 s",
-    "runs": 127,
+    "runs": 113,
     "pct": 100.0
    },
    {
     "label": "Later attempts, rest 20 s to 2 min",
-    "runs": 632,
+    "runs": 580,
     "pct": 101.2
    },
    {
     "label": "First run after a break of 15 min+",
-    "runs": 97,
+    "runs": 94,
     "pct": 97.5
    }
   ]
@@ -12636,14 +12478,14 @@
   "2026-12-10": [
    {
     "scenario": "AIR TRACK SMOOTH V3 150 - RANKED",
-    "runs": 10,
-    "on_target": 26,
-    "reaction_ms": 88,
+    "runs": 14,
+    "on_target": 27,
+    "reaction_ms": 100,
     "overshoot_pct": 16,
     "pps_by_distance": {
      "far": 6.1,
      "mid": 7.5,
-     "close": 6.3
+     "close": 6.8
     }
    }
   ]
