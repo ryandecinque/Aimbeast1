@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10 13:37",
- "updated_utc": "2026-12-10T06:37:25Z",
+ "updated": "2026-12-10 13:42",
+ "updated_utc": "2026-12-10T06:42:31Z",
  "today": {
   "date": "2026-12-10",
   "progress": {}
@@ -40,8 +40,8 @@
    "master3": 660.0,
    "official_best": 548.0,
    "best_14d": 476.0,
-   "median_14d": 423,
-   "runs_14d": 19,
+   "median_14d": 424,
+   "runs_14d": 20,
    "steps": [
     0.0,
     180.0,
@@ -337,9 +337,9 @@
     },
     {
      "date": "2026-12-10",
-     "median": 422,
+     "median": 424,
      "best": 476,
-     "runs": 6
+     "runs": 7
     }
    ]
   },
@@ -2237,27 +2237,27 @@
  "days": [
   {
    "date": "2026-12-10",
-   "runs": 6,
-   "restarts": 6,
-   "rest_median_s": 113,
+   "runs": 7,
+   "restarts": 8,
+   "rest_median_s": 104,
    "rest_longest_s": 165,
    "breaks": [],
    "playlists": [
     {
      "name": "(single scenario)",
-     "runs": 6,
+     "runs": 7,
      "first": "13:22",
-     "last": "13:37"
+     "last": "13:40"
     }
    ],
    "scenarios": [
     {
      "name": "AIR TRACK SMOOTH V3 150% - RANKED",
-     "runs": 6,
+     "runs": 7,
      "routine": "(single scenario)",
      "first": "13:22",
      "best": 476,
-     "median": 422
+     "median": 424
     }
    ]
   },
@@ -8255,7 +8255,7 @@
   }
  ],
  "rest_effect": {
-  "runs": 1700,
+  "runs": 1702,
   "days": 48,
   "groups": [
    {
@@ -8270,7 +8270,7 @@
    },
    {
     "label": "Later attempts, rest 20 s to 2 min",
-    "runs": 629,
+    "runs": 631,
     "pct": 101.2
    },
    {
@@ -12636,14 +12636,14 @@
   "2026-12-10": [
    {
     "scenario": "AIR TRACK SMOOTH V3 150 - RANKED",
-    "runs": 6,
+    "runs": 8,
     "on_target": 27,
     "reaction_ms": 88,
-    "overshoot_pct": 14,
+    "overshoot_pct": 15,
     "pps_by_distance": {
-     "far": 6.2,
-     "mid": 7.8,
-     "close": 5.5
+     "far": 6.1,
+     "mid": 7.7,
+     "close": 6.3
     }
    }
   ]
