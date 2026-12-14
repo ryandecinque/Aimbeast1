@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10 13:57",
- "updated_utc": "2026-12-10T06:57:23Z",
+ "updated": "2026-12-14 10:13",
+ "updated_utc": "2026-12-14T03:13:05Z",
  "today": {
-  "date": "2026-12-10",
+  "date": "2026-12-14",
   "progress": {}
  },
  "plan_start": "2026-10-07",
@@ -11,9 +11,9 @@
    "name": "SMOOTH THIN TRACK V2",
    "master3": 616.0,
    "official_best": 555.0,
-   "best_14d": 452.0,
-   "median_14d": 415,
-   "runs_14d": 12,
+   "best_14d": null,
+   "median_14d": null,
+   "runs_14d": 0,
    "steps": [
     0.0,
     168.0,
@@ -40,8 +40,8 @@
    "master3": 660.0,
    "official_best": 548.0,
    "best_14d": 476.0,
-   "median_14d": 423,
-   "runs_14d": 27,
+   "median_14d": 424,
+   "runs_14d": 18,
    "steps": [
     0.0,
     180.0,
@@ -95,9 +95,9 @@
    "name": "PASU TRACK EVO (RCT) - 0.85X",
    "master3": 506.0,
    "official_best": 398.0,
-   "best_14d": 347.0,
-   "median_14d": 321,
-   "runs_14d": 3,
+   "best_14d": null,
+   "median_14d": null,
+   "runs_14d": 0,
    "steps": [
     0.0,
     138.0,
@@ -2099,6 +2099,32 @@
   }
  ],
  "days": [
+  {
+   "date": "2026-12-14",
+   "runs": 1,
+   "restarts": 0,
+   "rest_median_s": null,
+   "rest_longest_s": null,
+   "breaks": [],
+   "playlists": [
+    {
+     "name": "(single scenario)",
+     "runs": 1,
+     "first": "10:09",
+     "last": "10:09"
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "PLST CLOSE",
+     "runs": 1,
+     "routine": "(single scenario)",
+     "first": "10:09",
+     "best": 232,
+     "median": 232
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "runs": 14,
@@ -8097,12 +8123,12 @@
   }
  ],
  "rest_effect": {
-  "runs": 1608,
-  "days": 47,
+  "runs": 1609,
+  "days": 48,
   "groups": [
    {
     "label": "First attempt on a scenario",
-    "runs": 643,
+    "runs": 644,
     "pct": 100.0
    },
    {
@@ -12486,6 +12512,18 @@
      "far": 6.2,
      "mid": 7.5,
      "close": 6.7
+    }
+   }
+  ],
+  "2026-12-14": [
+   {
+    "scenario": "PLST CLOSE",
+    "runs": 1,
+    "on_target": 10,
+    "reaction_ms": 283,
+    "overshoot_pct": 77,
+    "pps_by_distance": {
+     "mid": 2.6
     }
    }
   ]
