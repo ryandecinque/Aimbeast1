@@ -1283,19 +1283,19 @@
  "2026-12-16": [
   {
    "scenario": "Air Track Smooth V3 150%",
-   "score": 444,
-   "time": "15:25",
+   "score": 454,
+   "time": "15:34",
    "gif": "best-airtrack-2026-12-16",
    "video": true,
-   "on_target": 27,
-   "reaction_ms": 83,
-   "overshoot_pct": 8,
+   "on_target": 28,
+   "reaction_ms": 67,
+   "overshoot_pct": 14,
    "best_14d": 476,
    "master3": 660,
-   "note": "Best of 2 recorded today (median 430). The clip is its 8 seconds with the most hits.",
+   "note": "Best of 5 recorded today (median 420). The clip is its 8 seconds with the most hits.",
    "model": {
     "file": "model-airtrack-2026-12-16",
-    "label": "Model: 533"
+    "label": "Model: 545"
    }
   }
  ]

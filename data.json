@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 15:32",
- "updated_utc": "2026-12-16T08:32:27Z",
+ "updated": "2026-12-16 15:37",
+ "updated_utc": "2026-12-16T08:37:29Z",
  "today": {
   "date": "2026-12-16",
   "progress": {}
@@ -41,7 +41,7 @@
    "official_best": 548.0,
    "best_14d": 476.0,
    "median_14d": 423,
-   "runs_14d": 21,
+   "runs_14d": 23,
    "steps": [
     0.0,
     180.0,
@@ -208,8 +208,8 @@
     {
      "date": "2026-12-16",
      "median": 421,
-     "best": 444,
-     "runs": 3
+     "best": 454,
+     "runs": 5
     }
    ]
   },
@@ -2107,26 +2107,26 @@
  "days": [
   {
    "date": "2026-12-16",
-   "runs": 3,
-   "restarts": 3,
+   "runs": 5,
+   "restarts": 5,
    "rest_median_s": 105,
    "rest_longest_s": 201,
    "breaks": [],
    "playlists": [
     {
      "name": "(single scenario)",
-     "runs": 3,
+     "runs": 5,
      "first": "15:24",
-     "last": "15:31"
+     "last": "15:35"
     }
    ],
    "scenarios": [
     {
      "name": "AIR TRACK SMOOTH V3 150% - RANKED",
-     "runs": 3,
+     "runs": 5,
      "routine": "(single scenario)",
      "first": "15:24",
-     "best": 444,
+     "best": 454,
      "median": 421
     }
    ]
@@ -8155,7 +8155,7 @@
   }
  ],
  "rest_effect": {
-  "runs": 1612,
+  "runs": 1614,
   "days": 49,
   "groups": [
    {
@@ -8170,7 +8170,7 @@
    },
    {
     "label": "Later attempts, rest 20 s to 2 min",
-    "runs": 583,
+    "runs": 585,
     "pct": 101.2
    },
    {
@@ -12562,14 +12562,14 @@
   "2026-12-16": [
    {
     "scenario": "AIR TRACK SMOOTH V3 150 - RANKED",
-    "runs": 3,
+    "runs": 5,
     "on_target": 26,
     "reaction_ms": 75,
-    "overshoot_pct": 8,
+    "overshoot_pct": 11,
     "pps_by_distance": {
      "far": 5.1,
      "mid": 7.0,
-     "close": 7.8
+     "close": 7.0
     }
    }
   ]
@@ -13919,19 +13919,19 @@
   "2026-12-16": [
    {
     "scenario": "Air Track Smooth V3 150%",
-    "score": 444,
-    "time": "15:25",
+    "score": 454,
+    "time": "15:34",
     "gif": "best-airtrack-2026-12-16",
     "video": true,
-    "on_target": 27,
-    "reaction_ms": 83,
-    "overshoot_pct": 8,
+    "on_target": 28,
+    "reaction_ms": 67,
+    "overshoot_pct": 14,
     "best_14d": 476,
     "master3": 660,
-    "note": "Best of 2 recorded today (median 430). The clip is its 8 seconds with the most hits.",
+    "note": "Best of 5 recorded today (median 420). The clip is its 8 seconds with the most hits.",
     "model": {
      "file": "model-airtrack-2026-12-16",
-     "label": "Model: 533"
+     "label": "Model: 545"
     }
    }
   ]
