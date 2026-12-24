@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Life Guide Journal</title>
+<style>
+:root{color-scheme:light dark;--bg:#f2f5f3;--card:#fff;--ink:#17211c;--soft:#5a6860;--line:#d9e0dc;--go:#1d6b49;--go-ink:#fff;--tint:#e2efe8;--bad:#a5352b}
+@media (prefers-color-scheme:dark){:root{--bg:#101613;--card:#19211d;--ink:#e8eeea;--soft:#9daba3;--line:#2d3832;--go:#6cc79b;--go-ink:#0c1a13;--tint:#20342a;--bad:#f0958b}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main,header{max-width:640px;margin:0 auto;padding:0 16px}
+header{padding-top:24px}
+main{padding-bottom:64px}
+h1{font-size:1.35rem;margin:0 0 14px}
+h2{font-size:1rem;margin:26px 0 8px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:8px 14px}
+button.main{background:var(--go);color:var(--go-ink);border-color:var(--go)}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+nav{display:flex;gap:4px;border-bottom:1px solid var(--line)}
+nav button{background:none;border:0;border-bottom:3px solid transparent;border-radius:0;color:var(--soft)}
+nav button[aria-current]{color:var(--ink);border-color:var(--go);font-weight:600}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:18px 0 10px}
+.row strong{text-align:center}
+.note{color:var(--soft);font-size:.9rem;margin:6px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills button{border-radius:22px;text-align:left}
+.pills button[aria-pressed=true]{background:var(--tint);border-color:var(--go)}
+details{margin-top:20px;border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:14px 0;font-weight:600}
+h3{font-size:.9rem;font-weight:500;color:var(--soft);margin:14px 0 8px}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+label.f{display:block;font-size:.9rem;color:var(--soft)}
+.f input,.f textarea,.f select{display:block;width:100%;margin-top:4px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;min-height:44px;font-size:16px}
+.f textarea{min-height:96px;resize:vertical}
+.f+.f.wide,.fields+.f{margin-top:12px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal b{text-align:center;font-size:.8rem;color:var(--soft);font-weight:500}
+.cal button{padding:0;min-height:50px;line-height:1.2;font-size:.95rem}
+.cal .some{background:var(--tint)}
+.cal .now{outline:2px solid var(--ink);outline-offset:-2px}
+.edit+.edit{border-top:1px solid var(--line)}
+.edit{display:flex;align-items:center;gap:8px;padding:8px 8px 8px 14px}
+.edit span{flex:1;min-width:0;overflow-wrap:anywhere}
+.edit small{color:var(--soft);display:block}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+form{display:grid;gap:10px}
+#msg{color:var(--bad);margin:12px 0 0}
+#msg:empty{display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>Life Guide Journal</h1>
+  <nav aria-label="Pages">
+    <button data-tab="day">Day</button><button data-tab="history">History</button><button data-tab="settings">Settings</button>
+  </nav>
+  <p id="msg" role="alert"></p>
+</header>
+<main>
+  <section id="day">
+    <div class="row"><button id="prev" aria-label="Previous day">‹</button><strong id="date"></strong><button id="next" aria-label="Next day">›</button></div>
+    <label class="f">Journal<textarea id="journal"></textarea></label>
+    <div id="didbox"><h2>What I did</h2><div class="pills" id="did"></div></div>
+    <details id="list"><summary>Pick from my list</summary><div id="lists"></div></details>
+    <details id="more"><summary>Sleep, weight, mood, food</summary>
+      <div class="fields">
+        <label class="f">Sleep (hours)<input id="sleep" type="number" inputmode="decimal" min="0" max="24" step="any"></label>
+        <label class="f">Weight<input id="weight" type="number" inputmode="decimal" min="0" step="any"></label>
+        <label class="f">How I felt<select id="mood"><option value="">Choose</option><option>Great</option><option>Good</option><option>Okay</option><option>Low</option><option>Bad</option></select></label>
+      </div>
+      <label class="f">What I ate<textarea id="food"></textarea></label>
+    </details>
+  </section>
+  <section id="history" hidden>
+    <div class="row"><button id="pm" aria-label="Previous month">‹</button><strong id="month"></strong><button id="nm" aria-label="Next month">›</button></div>
+    <div class="cal" id="cal"></div>
+    <p class="note">Shaded days have something written or picked. Tap a day to open it.</p>
+    <div id="statbox"><h2>Last 30 days</h2><div class="card" id="stats"></div></div>
+  </section>
+  <section id="settings" hidden>
+    <h2>Add to my list</h2>
+    <form id="add">
+      <label class="f">Name<input id="hname" required maxlength="80"></label>
+      <label class="f">Group<select id="hgroup"><option>Morning</option><option>During the day</option><option>Food</option><option>Evening</option><option>Now and then</option></select></label>
+      <button class="main">Add</button>
+    </form>
+    <h2>My list</h2>
+    <div class="card" id="mine"></div>
+    <h2>Backup</h2>
+    <p class="note">Everything you enter stays in this browser on this device. Clearing your browser data erases it. A backup file lets you get it back or move it to another device.</p>
+    <div class="acts"><button id="save">Save backup</button><button id="load">Load backup</button><input id="file" type="file" accept=".json,application/json" hidden></div>
+    <p class="note" id="last"></p>
+  </section>
+</main>
+<script>
+(() => {
+'use strict';
+const KEY = 'life-guide-journal', GROUPS = ['Morning', 'During the day', 'Food', 'Evening', 'Now and then'];
+const $ = id => document.getElementById(id);
+const START = [
+  ['Morning', 'Say my creed in the mirror'], ['Morning', 'Shake out my face and body'],
+  ['Morning', 'Cold water face wash and massage'], ['Morning', 'Mirror flexing'], ['Morning', 'Check-in photo'],
+  ['During the day', 'Hourly timer: posture, stretch, deep breaths'], ['During the day', '5 different movements'],
+  ['During the day', 'Stomach vacuums'], ['During the day', 'Stomping'], ['During the day', 'Time outside in the sun'],
+  ['During the day', '5-minute focus meditation'], ['During the day', 'Self-massage'],
+  ['Food', 'Ate only unprocessed food'], ['Food', 'Ate slowly, small bites'],
+  ['Food', '10-minute walk after eating'], ['Food', 'Brushed and flossed after meals'],
+  ['Evening', 'Read the Life Guide'], ['Evening', 'Screens and lights down before bed'],
+  ['Now and then', 'Stomach massage'], ['Now and then', 'Eye chart practice'], ['Now and then', 'Photos of teeth, skin, hair, nails']
+];
+const fresh = () => ({ v: 1, habits: START.map(([group, name], i) => ({ id: 's' + i, group, name })), days: {} });
+
+// Dates are held at noon so clock changes never skip or repeat a day.
+const key = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const parse = k => { const [y, m, d] = k.split('-').map(Number); return new Date(y, m - 1, d, 12); };
+const shift = (k, n) => { const d = parse(k); d.setDate(d.getDate() + n); return key(d); };
+const today = () => key(new Date());
+
+function clean(x) {
+  if (!x || x.v !== 1 || !Array.isArray(x.habits) || !x.days || typeof x.days !== 'object' || Array.isArray(x.days)) throw Error('bad');
+  const isDay = k => typeof k === 'string' && /^\d{4}-\d\d-\d\d$/.test(k) && key(parse(k)) === k;
+  const ids = new Set(), out = { v: 1, habits: [], days: {} };
+  for (const h of x.habits) {
+    if (!h || typeof h.id !== 'string' || typeof h.name !== 'string' || ids.has(h.id) || !GROUPS.includes(h.group)) throw Error('bad');
+    ids.add(h.id);
+    const n = { id: h.id, group: h.group, name: h.name };
+    if (isDay(h.end)) n.end = h.end;
+    out.habits.push(n);
+  }
+  for (const [k, d] of Object.entries(x.days)) {
+    if (!isDay(k) || !d || typeof d !== 'object') throw Error('bad');
+    const n = { done: Array.isArray(d.done) ? [...new Set(d.done.filter(i => ids.has(i)))] : [] };
+    for (const f of FIELDS) if (typeof d[f] === 'string' && d[f]) n[f] = d[f];
+    out.days[k] = n;
+  }
+  if (isDay(x.backup)) out.backup = x.backup;
+  return out;
+}
+const FIELDS = ['sleep', 'weight', 'mood', 'food', 'journal'];
+let data, locked = false, tab = 'day', day = today(), seen = today(), month = today().slice(0, 7);
+
+function read() {
+  try { const s = localStorage.getItem(KEY); data = s ? clean(JSON.parse(s)) : fresh(); locked = false; }
+  catch (e) { data = fresh(); locked = true; $('msg').textContent = 'Your saved data could not be read, so changes are not being saved. Load a backup in Settings to fix this.'; }
+}
+function write() {
+  if (locked) return false;
+  try { localStorage.setItem(KEY, JSON.stringify(data)); $('msg').textContent = ''; return true; }
+  catch (e) { $('msg').textContent = 'This browser is not letting the journal save. Private browsing or full storage can cause that.'; return false; }
+}
+const entry = k => data.days[k] || { done: [] };
+const did = (h, k) => entry(k).done.includes(h.id);
+const active = (h, k) => !h.end || k < h.end;
+const logged = k => { const e = entry(k); return e.done.length > 0 || FIELDS.some(f => e[f]); };
+function el(tag, props = {}, ...kids) { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; }
+function drawDay() {
+  const t = today();
+  $('date').textContent = (day === t ? 'Today, ' : day === shift(t, -1) ? 'Yesterday, ' : '') + parse(day).toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
+  $('next').disabled = day >= t;
+  drawPicks();
+  for (const f of FIELDS) $(f).value = entry(day)[f] || '';
+  $('list').open = false;
+  $('more').open = ['sleep', 'weight', 'mood', 'food'].some(f => entry(day)[f]);
+}
+function drawPicks() {
+  const pill = h => {
+    const b = el('button', { textContent: h.name });
+    b.setAttribute('aria-pressed', did(h, day));
+    b.onclick = () => {
+      const e = data.days[day] ||= { done: [] };
+      e.done = did(h, day) ? e.done.filter(i => i !== h.id) : [...e.done, h.id];
+      write(); b.setAttribute('aria-pressed', did(h, day)); drawDid();
+    };
+    return b;
+  };
+  $('lists').replaceChildren(...GROUPS.flatMap(g => {
+    const hs = data.habits.filter(h => h.group === g && active(h, day));
+    return hs.length ? [el('h3', { textContent: g }), el('div', { className: 'pills' }, ...hs.map(pill))] : [];
+  }));
+  drawDid();
+}
+function drawDid() {
+  const hs = data.habits.filter(h => did(h, day));
+  $('didbox').hidden = !hs.length;
+  $('did').replaceChildren(...hs.map(h => {
+    const b = el('button', { textContent: h.name + ' ×' });
+    b.setAttribute('aria-label', 'Take off ' + h.name);
+    b.onclick = () => { data.days[day].done = entry(day).done.filter(i => i !== h.id); write(); drawPicks(); };
+    return b;
+  }));
+}
+function drawHistory() {
+  const first = parse(month + '-01'), t = today();
+  $('month').textContent = first.toLocaleDateString(undefined, { month: 'long', year: 'numeric' });
+  $('nm').disabled = month >= t.slice(0, 7);
+  const cells = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map(x => el('b', { textContent: x }));
+  for (let i = (first.getDay() + 6) % 7; i > 0; i--) cells.push(el('span'));
+  for (let k = month + '-01'; k.startsWith(month); k = shift(k, 1)) {
+    const c = el('button', { disabled: k > t, className: (logged(k) ? 'some' : '') + (k === t ? ' now' : '') }, String(+k.slice(8)));
+    c.setAttribute('aria-label', parse(k).toLocaleDateString(undefined, { month: 'long', day: 'numeric' }) + (logged(k) ? ', has an entry' : ''));
+    c.onclick = () => { day = k; show('day'); };
+    cells.push(c);
+  }
+  $('cal').replaceChildren(...cells);
+  const span = Array.from({ length: 30 }, (_, i) => shift(t, -i));
+  const rows = data.habits.map(h => [h, span.filter(k => did(h, k)).length]).filter(([, n]) => n);
+  $('statbox').hidden = !rows.length;
+  $('stats').replaceChildren(...rows.map(([h, n]) => el('div', { className: 'edit' }, el('span', { textContent: h.name }), n + (n === 1 ? ' day' : ' days'))));
+}
+function drawSettings() {
+  const t = today();
+  $('mine').replaceChildren(...data.habits.filter(h => active(h, t)).map(h => {
+    const ren = el('button', { textContent: 'Rename' }), rem = el('button', { textContent: 'Remove' });
+    ren.setAttribute('aria-label', 'Rename ' + h.name); rem.setAttribute('aria-label', 'Remove ' + h.name);
+    ren.onclick = () => { const n = prompt('New name', h.name); if (n && n.trim()) { h.name = n.trim().slice(0, 80); write(); drawSettings(); } };
+    rem.onclick = () => { if (confirm('Remove "' + h.name + '"? Past days keep it.')) { h.end = t; write(); drawSettings(); } };
+    return el('div', { className: 'edit' }, el('span', {}, h.name, el('small', { textContent: h.group })), ren, rem);
+  }));
+  $('last').textContent = data.backup ? 'Last backup: ' + parse(data.backup).toLocaleDateString() : '';
+}
+function show(name) {
+  tab = name;
+  for (const b of document.querySelectorAll('nav button')) { $(b.dataset.tab).hidden = b.dataset.tab !== name; b.dataset.tab === name ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'); }
+  ({ day: drawDay, history: drawHistory, settings: drawSettings })[name]();
+}
+for (const b of document.querySelectorAll('nav button')) b.onclick = () => show(b.dataset.tab);
+$('prev').onclick = () => { day = shift(day, -1); drawDay(); };
+$('next').onclick = () => { day = shift(day, 1); drawDay(); };
+const moveMonth = n => { const d = parse(month + '-01'); d.setMonth(d.getMonth() + n); month = key(d).slice(0, 7); drawHistory(); };
+$('pm').onclick = () => moveMonth(-1); $('nm').onclick = () => moveMonth(1);
+for (const f of FIELDS) $(f).oninput = () => { const e = data.days[day] ||= { done: [] }; if ($(f).value) e[f] = $(f).value; else delete e[f]; write(); };
+$('add').onsubmit = ev => {
+  ev.preventDefault();
+  const name = $('hname').value.trim(), g = $('hgroup').value; if (!name) return;
+  const h = { id: 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name, group: g };
+  data.habits.push(h); write(); $('hname').value = ''; drawSettings();
+};
+$('save').onclick = () => {
+  if (locked) return;
+  data.backup = today(); write();
+  const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
+  const a = el('a', { href: url, download: 'life-guide-journal-' + today() + '.json' }); document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10000); drawSettings();
+};
+$('load').onclick = () => $('file').click();
+$('file').onchange = async () => {
+  const f = $('file').files[0]; $('file').value = ''; if (!f) return;
+  let next; try { next = clean(JSON.parse(await f.text())); } catch (e) { alert('That file is not a Life Guide Journal backup. Nothing was changed.'); return; }
+  if (!confirm('Replace everything in this browser with the backup? It has ' + Object.keys(next.days).length + ' days in it.')) return;
+  const old = data, was = locked; data = next; locked = false;
+  if (!write()) { data = old; locked = was; }
+  show(tab);
+};
+// Another tab changed the data, or the page was left open past midnight.
+addEventListener('storage', e => { if (e.key === KEY || e.key === null) { read(); show(tab); } });
+document.addEventListener('visibilitychange', () => { const t = today(); if (!document.hidden && t !== seen) { if (day === seen) day = t; seen = t; show(tab); } });
+read(); show('day');
+})();
+</script>
+</body>
+</html>
