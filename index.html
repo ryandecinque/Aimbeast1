@@ -26,6 +26,7 @@ nav button{background:none;border:0;border-bottom:3px solid transparent;border-r
 nav button[aria-current]{color:var(--ink);border-color:var(--go);font-weight:600}
 .row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:18px 0 10px}
 .row strong{text-align:center}
+#posted{margin:0 0 16px;padding:12px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
 .note{color:var(--soft);font-size:.9rem;margin:6px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .pills{display:flex;flex-wrap:wrap;gap:8px}
@@ -65,6 +66,7 @@ form{display:grid;gap:10px}
 <main>
   <section id="day">
     <div class="row"><button id="prev" aria-label="Previous day">‹</button><strong id="date"></strong><button id="next" aria-label="Next day">›</button></div>
+    <div id="postbox" hidden><h2>Posted</h2><p class="card" id="posted"></p></div>
     <label class="f">Journal<textarea id="journal"></textarea></label>
     <div id="didbox"><h2>What I did</h2><div class="pills" id="did"></div></div>
     <details id="list"><summary>Pick from my list</summary><div id="lists"></div></details>
@@ -93,7 +95,7 @@ form{display:grid;gap:10px}
     <h2>My list</h2>
     <div class="card" id="mine"></div>
     <h2>Backup</h2>
-    <p class="note">Everything you enter stays in this browser on this device. Clearing your browser data erases it. A backup file lets you get it back or move it to another device.</p>
+    <p class="note">Everything you enter here stays in this browser on this device. Entries under Posted are public and are not part of the backup. Clearing your browser data erases it. A backup file lets you get it back or move it to another device.</p>
     <div class="acts"><button id="save">Save backup</button><button id="load">Load backup</button><input id="file" type="file" accept=".json,application/json" hidden></div>
     <p class="note" id="last"></p>
   </section>
@@ -143,6 +145,7 @@ function clean(x) {
   return out;
 }
 const FIELDS = ['sleep', 'weight', 'mood', 'food', 'journal'];
+let posts = {};
 let data, locked = false, tab = 'day', day = today(), seen = today(), month = today().slice(0, 7);
 
 function read() {
@@ -157,17 +160,19 @@ function write() {
 const entry = k => data.days[k] || { done: [] };
 const did = (h, k) => entry(k).done.includes(h.id);
 const active = (h, k) => !h.end || k < h.end;
-const logged = k => { const e = entry(k); return e.done.length > 0 || FIELDS.some(f => e[f]); };
+const logged = k => { const e = entry(k); return !!posts[k] || e.done.length > 0 || FIELDS.some(f => e[f]); };
 function el(tag, props = {}, ...kids) { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; }
 function drawDay() {
   const t = today();
   $('date').textContent = (day === t ? 'Today, ' : day === shift(t, -1) ? 'Yesterday, ' : '') + parse(day).toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
   $('next').disabled = day >= t;
+  drawPosted();
   drawPicks();
   for (const f of FIELDS) $(f).value = entry(day)[f] || '';
   $('list').open = false;
   $('more').open = ['sleep', 'weight', 'mood', 'food'].some(f => entry(day)[f]);
 }
+function drawPosted() { $('postbox').hidden = !posts[day]; $('posted').textContent = posts[day] || ''; }
 function drawPicks() {
   const pill = h => {
     const b = el('button', { textContent: h.name });
@@ -261,6 +266,11 @@ $('file').onchange = async () => {
 addEventListener('storage', e => { if (e.key === KEY || e.key === null) { read(); show(tab); } });
 document.addEventListener('visibilitychange', () => { const t = today(); if (!document.hidden && t !== seen) { if (day === seen) day = t; seen = t; show(tab); } });
 read(); show('day');
+// entries.json holds entries posted publicly in the repo. They are only shown, never mixed into this browser's own data.
+fetch('entries.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).then(x => {
+  posts = Object.fromEntries(Object.entries(x || {}).filter(([, t]) => typeof t === 'string'));
+  if (tab === 'day') drawPosted(); else if (tab === 'history') drawHistory();
+}).catch(() => {});
 })();
 </script>
 </body>
